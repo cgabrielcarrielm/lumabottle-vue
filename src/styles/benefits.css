@@ -1,0 +1,20 @@
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.benefit-card {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 26px;
+  background: rgba(255, 255, 255, 0.76);
+}
+
+.benefit-card h3 {
+  color: var(--primary-dark);
+}
+
+.benefit-card p {
+  margin-bottom: 0;
+}

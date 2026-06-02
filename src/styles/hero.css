@@ -1,0 +1,26 @@
+.hero {
+  min-height: calc(100vh - 78px);
+  display: grid;
+  grid-template-columns: 1fr 0.78fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.hero-text {
+  max-width: 610px;
+  margin-bottom: 30px;
+}
+
+.hero-image {
+  display: grid;
+  min-height: 520px;
+  place-items: center;
+  border-radius: 18px;
+  background: linear-gradient(145deg, var(--panel-start), var(--panel-end));
+  box-shadow: 0 24px 60px var(--shadow);
+}
+
+.hero-image img {
+  width: min(82%, 350px);
+  filter: drop-shadow(0 28px 24px rgba(30, 41, 59, 0.24));
+}
